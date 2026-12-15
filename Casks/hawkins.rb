@@ -1,6 +1,6 @@
 cask "hawkins" do
-  version "0.2.0"
-  sha256 "072691a4d29f28243295600a847f931227213506a36727ab2d0256e7e9f26e7a"
+  version "0.3.0"
+  sha256 "f6c9046904abe2ef34bc9f37a34e97a996651c1c74846fef297582cb4af04c4c"
 
   url "https://github.com/sean-mca/hawkins/releases/download/v#{version}/Hawkins-#{version}-arm64.zip"
   name "Hawkins"
